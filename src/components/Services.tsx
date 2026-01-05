@@ -1,10 +1,10 @@
 import Reveal from "@/components/Reveal";
-import { FaPalette, FaCode, FaChartLine } from "react-icons/fa";
+import { FaPalette, FaCode, FaMobileAlt } from "react-icons/fa";
 
 const services = [
   { title: "Content Design", desc: "Crafting visually compelling and strategically designed content that tells your brand story and engages your audience effectively.", Icon: FaPalette },
   { title: "Website Development", desc: "Building fast, responsive, and modern web applications with cutting-edge technologies to elevate your digital presence.", active: true, Icon: FaCode },
-  { title: "Digital Marketing", desc: "Driving measurable results through data-driven strategies and creative campaigns that connect your brand with the right audience.", Icon: FaChartLine },
+  { title: "Mobile Dev", desc: "Developing high-performance mobile applications that provide seamless user experiences and scalable solutions.", Icon: FaMobileAlt },
 ];
 
 export default function Services() {

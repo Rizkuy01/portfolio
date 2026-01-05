@@ -14,7 +14,7 @@ const items = [
   },
   {
     title: "Cooperative",
-    desc: "I enjoy collaborating and supporting the team to achieve results.",
+    desc: "I enjoy collaborating and supporting team to achieve results.",
     Icon: FaHandshake,
   },
   {

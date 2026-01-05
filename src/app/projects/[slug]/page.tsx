@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { getPrevNext, getProject } from "@/data/projects";
+import { FaGithub } from "react-icons/fa";
 
 
 export default function ProjectDetailPage() {
@@ -94,6 +95,17 @@ export default function ProjectDetailPage() {
                   Live Demo
                 </a>
               )}
+              {project.repoUrl && (
+                <a
+                  href={project.repoUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 rounded-md border border-white/20 bg-white/5 px-5 py-2.5 text-sm font-medium text-white/80 hover:bg-white/10 hover:text-white"
+                >
+                  <FaGithub className="text-white/80" />
+                  Repository
+                </a>
+              )}
               <Link
                 href="/#project"
                 className="rounded-md border border-white/20 px-5 py-2.5 text-sm font-medium text-white/80 hover:border-white/40 hover:text-white"
@@ -133,6 +145,18 @@ export default function ProjectDetailPage() {
               {project.solution}
             </p>
           </div>
+        </div>
+
+        <div className="mt-8 rounded-2xl border border-white/10 bg-white/5 p-6">
+          <h3 className="text-lg font-semibold">Key Features</h3>
+          <ul className="mt-4 grid gap-2 text-sm text-white/70 md:grid-cols-2">
+            {project.features.map((f) => (
+              <li key={f} className="flex gap-2">
+                <span className="mt-2 h-1.5 w-1.5 rounded-full bg-violet-400" />
+                <span>{f}</span>
+              </li>
+            ))}
+          </ul>
         </div>
 
         <h3 className="mt-10 text-lg font-semibold">Screenshots</h3>

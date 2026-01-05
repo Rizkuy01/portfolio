@@ -1,4 +1,6 @@
-import { FaMapMarkerAlt, FaEnvelope, FaLink } from "react-icons/fa";
+"use client";
+
+import { FaMapMarkerAlt, FaEnvelope, FaLink, FaGithub, FaInstagram, FaLinkedinIn } from "react-icons/fa";
 
 const CONTACT = {
   location: "Karawang, West Java, Indonesia",
@@ -11,6 +13,14 @@ export default function Footer() {
   const waHref = `https://wa.me/${CONTACT.whatsappNumber}?text=${encodeURIComponent(
     CONTACT.whatsappText
   )}`;
+
+  const handleSocialClick = (url: string) => {
+    window.open(url, "_blank", "noopener,noreferrer");
+  };
+
+  const handleEmailClick = () => {
+    window.location.href = "mailto:rizkysaputraa2004@gmail.com";
+  };
 
   return (
     <footer className="relative mt-8 border-t border-white/10 bg-black/20">
@@ -110,9 +120,45 @@ export default function Footer() {
         {/* bottom bar */}
         <div className="mt-12 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs text-white/50 md:flex-row md:items-center md:justify-between">
           <p>© {new Date().getFullYear()} Rizky Saputra. All rights reserved.</p>
-          <p className="text-white/40">
-            Built with Next.js + Tailwind CSS
-          </p>
+          <div className="flex items-center gap-4">
+            <div className="flex items-center gap-3">
+              <button
+                onClick={() => handleSocialClick("https://www.linkedin.com/in/rzkysptrrr/")}
+                className="grid h-8 w-8 place-items-center rounded-full bg-white/5 ring-1 ring-white/10 transition hover:bg-white/10 hover:text-white cursor-pointer"
+                aria-label="LinkedIn"
+                type="button"
+              >
+                <FaLinkedinIn size={14} />
+              </button>
+              <button
+                onClick={() => handleSocialClick("https://github.com/Rizkuy01")}
+                className="grid h-8 w-8 place-items-center rounded-full bg-white/5 ring-1 ring-white/10 transition hover:bg-white/10 hover:text-white cursor-pointer"
+                aria-label="GitHub"
+                type="button"
+              >
+                <FaGithub size={14} />
+              </button>
+              <button
+                onClick={() => handleSocialClick("https://www.instagram.com/rzkysptrrr")}
+                className="grid h-8 w-8 place-items-center rounded-full bg-white/5 ring-1 ring-white/10 transition hover:bg-white/10 hover:text-white cursor-pointer"
+                aria-label="Instagram"
+                type="button"
+              >
+                <FaInstagram size={14} />
+              </button>
+              <button
+                onClick={handleEmailClick}
+                className="grid h-8 w-8 place-items-center rounded-full bg-white/5 ring-1 ring-white/10 transition hover:bg-white/10 hover:text-white cursor-pointer"
+                aria-label="Email"
+                type="button"
+              >
+                <FaEnvelope size={14} />
+              </button>
+            </div>
+            <p className="text-white/40">
+              Built with Next.js + Tailwind CSS
+            </p>
+          </div>
         </div>
       </div>
     </footer>

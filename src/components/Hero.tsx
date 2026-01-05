@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { FaDribbble, FaInstagram, FaBehance, FaLinkedinIn } from "react-icons/fa";
+import { FaGithub, FaInstagram, FaLinkedinIn, FaEnvelope } from "react-icons/fa";
 
 export default function Hero() {
   return (
@@ -63,36 +63,42 @@ export default function Hero() {
           </div>
 
           {/* socials */}
-          <div className="mt-6 flex items-center justify-end gap-3 text-white/70">
+          <div className="pointer-events-auto mt-6 flex items-center justify-end gap-3 text-white/70">
             <span className="mr-2 text-xs text-white/60">Find Me On</span>
 
             <a
-              href="#"
-              className="grid h-9 w-9 place-items-center rounded-full bg-white/5 ring-1 ring-white/10 hover:bg-white/10"
-              aria-label="Dribbble"
+              href="https://www.linkedin.com/in/rzkysptrrr/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="pointer-events-auto grid h-9 w-9 place-items-center rounded-full bg-white/5 ring-1 ring-white/10 transition hover:bg-white/10 hover:text-white"
+              aria-label="LinkedIn"
             >
-              <FaDribbble />
+              <FaLinkedinIn />
             </a>
             <a
-              href="#"
-              className="grid h-9 w-9 place-items-center rounded-full bg-white/5 ring-1 ring-white/10 hover:bg-white/10"
+              href="https://github.com/Rizkuy01"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="pointer-events-auto grid h-9 w-9 place-items-center rounded-full bg-white/5 ring-1 ring-white/10 transition hover:bg-white/10 hover:text-white"
+              aria-label="GitHub"
+            >
+              <FaGithub />
+            </a>
+            <a
+              href="https://www.instagram.com/rzkysptrrr"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="pointer-events-auto grid h-9 w-9 place-items-center rounded-full bg-white/5 ring-1 ring-white/10 transition hover:bg-white/10 hover:text-white"
               aria-label="Instagram"
             >
               <FaInstagram />
             </a>
             <a
-              href="#"
-              className="grid h-9 w-9 place-items-center rounded-full bg-white/5 ring-1 ring-white/10 hover:bg-white/10"
-              aria-label="Behance"
+              href="mailto:rizkysaputraa2004@gmail.com"
+              className="pointer-events-auto grid h-9 w-9 place-items-center rounded-full bg-white/5 ring-1 ring-white/10 transition hover:bg-white/10 hover:text-white"
+              aria-label="Email"
             >
-              <FaBehance />
-            </a>
-            <a
-              href="#"
-              className="grid h-9 w-9 place-items-center rounded-full bg-white/5 ring-1 ring-white/10 hover:bg-white/10"
-              aria-label="LinkedIn"
-            >
-              <FaLinkedinIn />
+              <FaEnvelope />
             </a>
           </div>
         </div>

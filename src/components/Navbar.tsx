@@ -50,8 +50,8 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 border-b border-white/10 bg-black/30 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
         <Link href="#home" className="font-semibold tracking-wide">
-          <span className="text-white">Sam</span>
-          <span className="text-violet-400">Creative</span>
+          <span className="text-white">Rizky</span>
+          <span className="text-violet-400">Saputra</span>
         </Link>
 
         {/* desktop nav */}

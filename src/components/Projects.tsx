@@ -25,7 +25,7 @@ export default function Projects() {
 
       <Reveal delay={0.1}>
         <div className="mt-10 space-y-4">
-          {projects.map((p, idx) => (
+          {projects.slice(0, 3).map((p, idx) => (
             <Reveal key={p.slug} delay={0.12 + idx * 0.05}>
               <article
                 className={[
@@ -68,6 +68,14 @@ export default function Projects() {
           ))}
         </div>
       </Reveal>
+      <div className="mt-8 flex justify-center">
+        <Link
+          href="/projects"
+          className="text-sm font-semibold text-violet-300 hover:text-violet-200"
+        >
+          See more project →
+        </Link>
+      </div>
     </section>
   );
 }
