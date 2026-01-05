@@ -51,7 +51,7 @@ export default function Navbar() {
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
         <Link href="#home" className="font-semibold tracking-wide">
           <span className="text-white">Rizky</span>
-          <span className="text-violet-400">Saputra</span>
+          <span className="text-violet-400">Portfolio</span>
         </Link>
 
         {/* desktop nav */}
